@@ -1,0 +1,10 @@
+{
+  "asset_path": "assets/images/exercises/good_food4.png",
+  "prompt": "collectible soft-vinyl 3D toy illustration, studio product lighting from top-left, glossy highlights, simplified rounded forms, crisp silhouette, limited palette of warm paper cream #F3EAD8, deep navy ink #152238, cobalt azzurro #1D4FBF, tomato red #C9342A, mustard ochre #E2A72E, field green #24745A, no text, no logos, no watermark, centered on a flat solid #00FF00 background for clean keying, yogurt healthy food sticker, verde/ocra accents, distinct silhouette, die-cut keyline",
+  "tool_model": "PIL programmatic generation (fallback)",
+  "date": "2026-12-17",
+  "source_raw": "docs/rework/assets/raw/good_food4.png",
+  "postprocess_script": "tool/assets/generate_assets.py",
+  "licence": "AI-generated synthetic artwork",
+  "synthetic": true
+}

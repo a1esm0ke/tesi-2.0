@@ -1,0 +1,34 @@
+targets:
+  $default:
+    sources:
+      exclude:
+        - lib/features/**/screens/**
+        - lib/features/**/widgets/**
+    builders:
+      freezed:
+        enabled: true
+        generate_for:
+          - lib/core/config/*.dart
+          - lib/core/models/*.dart
+          - lib/features/**/providers/*.dart
+
+      json_serializable:
+        enabled: true
+        options:
+          checked: true
+          create_factory: true
+          explicit_to_json: true
+          ignore_unannotated: true
+        generate_for:
+          - lib/core/config/*.dart
+          - lib/core/models/*.dart
+          - lib/features/**/providers/*.dart
+
+      riverpod_generator:riverpod_generator:
+        enabled: true
+        generate_for:
+          - lib/core/config/*.dart
+          - lib/core/models/*.dart
+          - lib/features/**/providers/*.dart
+          - lib/core/di/*.dart
+          - lib/core/services/*.dart
